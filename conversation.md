@@ -4,7 +4,7 @@
 **Person:** Brooks  
 **Goal:** Income that can become **full-time**, via a **business**, not a side hustle and not another IT job as the destination.
 
-Saved locally at `C:\Users\Arch Valor\Desktop\find-brooks-a-new-job` (not git, not GitHub). Skill-based ranking: `canvases/income-path-ranking.canvas.tsx`. Easiest-entry / new-skill ranking: `canvases/easiest-entry-income.canvas.tsx`. Driver + drone ranking: `canvases/driver-drone-income.canvas.tsx`.
+Saved locally at `C:\Users\Arch Valor\Desktop\find-brooks-a-new-job` and on public GitHub: https://github.com/archvalor/find-brooks-a-new-job. Skill-based ranking: `canvases/income-path-ranking.canvas.tsx`. Easiest-entry / new-skill ranking: `canvases/easiest-entry-income.canvas.tsx`. Driver + drone ranking: `canvases/driver-drone-income.canvas.tsx`.
 
 ## What we agreed
 
@@ -148,6 +148,8 @@ Locked: Active or Contingent; ≥1 acre; casita/building preferred; city/utility
 
 ## Session log
 
+- 5 Dec 2026: Brooks asked to copy this folder to GitHub, not GitLab. Signed in as **archvalor**. Public repo: https://github.com/archvalor/find-brooks-a-new-job. The Desktop folder stays the working copy.
+- 5 Dec 2026, evening: Brooks asked to make that GitHub repo public and to upload the Desktop copy.
 - 20 Aug 2026: Named this agent; saved folder on Desktop (no git). Agreed full-time path, redacted money, life goals as filters.
 - 24 Aug 2026: Brooks filled intake (salary, benefits, Fidelity totals screenshot, skills, RV, quit date, business / leave IT). Agent wrote `intake.md`, this file, and the ranking canvas. Asked Brooks to save the conversation — this update is that save.
 - 15 Sep 2026: Planning a 40th-birthday cruise for **1 Oct 2027**. Researched cheapest US cruise season (Sep lowest; Sep–mid Nov cheapest stretch). Canvas: `canvases/us-cruise-cheapest-season.canvas.tsx`.

@@ -1,6 +1,6 @@
 # find brooks a new job
 
-Local notes for Brooks’s full-time income search. This folder is on this computer only (Desktop). It is not a git repository and is not on GitHub.
+Local notes for Brooks’s full-time income search. This folder is on the Desktop and is a public GitHub repo: https://github.com/archvalor/find-brooks-a-new-job.
 
 When you say **find brooks a new job**, the agent should open this folder and continue from these files.
 
