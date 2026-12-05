@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Ranch model — 3D</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #efeae2; color: #1c1915; font-family: "Segoe UI", Georgia, sans-serif; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center;
+      padding: 12px 18px; background: #1c1915; color: #f6f1e8;
+    }
+    header p { margin: 0; font-size: 15px; max-width: 70ch; }
+    button {
+      font: inherit; font-size: 16px; padding: 8px 14px;
+      background: #f6f1e8; color: #1c1915; border: 0; cursor: pointer;
+    }
+    button.on { background: #d7c4a3; }
+    main { padding: 14px 18px 28px; }
+    h1 { font-size: 28px; font-weight: 600; margin: 0 0 6px; }
+    .note { margin: 0 0 12px; max-width: 85ch; line-height: 1.45; }
+    #view { width: 100%; height: 72vh; display: block; background: #d5dde3; cursor: grab; }
+    #view.walk { cursor: crosshair; }
+  </style>
+</head>
+<body>
+  <header>
+    <button type="button" id="exterior">Exterior</button>
+    <button type="button" id="rooms">Show rooms</button>
+    <button type="button" id="walk">Walk inside</button>
+    <button type="button" id="reset">Reset view</button>
+    <p>Drag to turn. Scroll to zoom. Right-drag to slide. In walk mode, click the picture, then use W A S D and the mouse. Q and E move up and down.</p>
+  </header>
+  <main>
+    <h1>Ranch model</h1>
+    <p class="note">
+      Study model, 20 Nov 2026. Finished area is the 1,568 sq ft main floor. The fireplace is centered on the wall between the master and the living room. The kitchen has no island and no table. Fridge, stove, wall oven, and microwave sit on the porch wall, with a window and a door onto the screened porch. Sage fiber cement, charcoal roof, white windows, stained-wood door, red-brick chimney and fireplace, no stone surround. Dark green cabinets, white counters, gold pulls. Light brown laminate, no carpet. The basement is an unfinished shell. The same model is saved as ranch-model.glb. This is not a permit drawing.
+    </p>
+    <canvas id="view"></canvas>
+  </main>
+  <script src="ranch-geometry.js"></script>
+  <script>
+    const canvas = document.getElementById("view");
+    const gl = canvas.getContext("webgl", { antialias: true, alpha: false });
+    if (!gl) document.querySelector(".note").textContent = "This browser could not start WebGL. Open ranch-model.glb in the Windows 3D Viewer instead.";
+
+    const vs = `
+      attribute vec3 aPos;
+      attribute vec3 aNrm;
+      uniform mat4 uMvp;
+      varying vec3 vN;
+      void main() {
+        vN = aNrm;
+        gl_Position = uMvp * vec4(aPos, 1.0);
+      }`;
+    const fs = `
+      precision mediump float;
+      varying vec3 vN;
+      uniform vec3 uColor;
+      uniform float uAlpha;
+      void main() {
+        vec3 n = normalize(vN);
+        vec3 L = normalize(vec3(0.35, 0.85, 0.4));
+        float lambert = abs(dot(n, L));
+        float shade = 0.38 + 0.62 * lambert;
+        gl_FragColor = vec4(uColor * shade, uAlpha);
+      }`;
+
+    function shader(type, src) {
+      const s = gl.createShader(type);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      return s;
+    }
+    const prog = gl.createProgram();
+    gl.attachShader(prog, shader(gl.VERTEX_SHADER, vs));
+    gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(prog);
+    gl.useProgram(prog);
+    const loc = {
+      pos: gl.getAttribLocation(prog, "aPos"),
+      nrm: gl.getAttribLocation(prog, "aNrm"),
+      mvp: gl.getUniformLocation(prog, "uMvp"),
+      color: gl.getUniformLocation(prog, "uColor"),
+      alpha: gl.getUniformLocation(prog, "uAlpha"),
+    };
+
+    const draws = RanchGeometry.build().map((part) => {
+      const pv = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, pv);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(part.positions), gl.STATIC_DRAW);
+      const nv = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, nv);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(part.normals), gl.STATIC_DRAW);
+      const iv = gl.createBuffer();
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, iv);
+      const idx = part.indices;
+      const wide = idx.some((n) => n > 65535);
+      const data = wide ? new Uint32Array(idx) : new Uint16Array(idx);
+      gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, data, gl.STATIC_DRAW);
+      return {
+        layer: part.layer,
+        alpha: part.alpha,
+        color: part.color,
+        pv, nv, iv,
+        count: idx.length,
+        type: wide ? gl.UNSIGNED_INT : gl.UNSIGNED_SHORT,
+      };
+    });
+
+    function mul(a, b) {
+      const o = new Array(16).fill(0);
+      for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) {
+        o[c * 4 + r] = a[r] * b[c * 4] + a[4 + r] * b[c * 4 + 1] + a[8 + r] * b[c * 4 + 2] + a[12 + r] * b[c * 4 + 3];
+      }
+      return o;
+    }
+    function perspective(fovy, aspect, near, far) {
+      const f = 1 / Math.tan(fovy / 2);
+      const nf = 1 / (near - far);
+      return [f / aspect, 0, 0, 0, 0, f, 0, 0, 0, 0, (far + near) * nf, -1, 0, 0, 2 * far * near * nf, 0];
+    }
+    function lookAt(eye, target, up) {
+      const zx = eye[0] - target[0], zy = eye[1] - target[1], zz = eye[2] - target[2];
+      let zl = Math.hypot(zx, zy, zz) || 1;
+      const z0 = zx / zl, z1 = zy / zl, z2 = zz / zl;
+      let xx = up[1] * z2 - up[2] * z1, xy = up[2] * z0 - up[0] * z2, xz = up[0] * z1 - up[1] * z0;
+      let xl = Math.hypot(xx, xy, xz) || 1;
+      xx /= xl; xy /= xl; xz /= xl;
+      const yx = z1 * xz - z2 * xy, yy = z2 * xx - z0 * xz, yz = z0 * xy - z1 * xx;
+      return [
+        xx, yx, z0, 0,
+        xy, yy, z1, 0,
+        xz, yz, z2, 0,
+        -(xx * eye[0] + xy * eye[1] + xz * eye[2]),
+        -(yx * eye[0] + yy * eye[1] + yz * eye[2]),
+        -(z0 * eye[0] + z1 * eye[1] + z2 * eye[2]),
+        1,
+      ];
+    }
+
+    const target0 = [30, 6, 12];
+    let yaw = 0.7, pitch = 0.45, dist = 78;
+    let target = target0.slice();
+    let walking = false;
+    let showRooms = false;
+    let eye = [0, 0, 0];
+    let walkYaw = 0.6, walkPitch = -0.05;
+
+    function orbitEye() {
+      const cp = Math.cos(pitch), sp = Math.sin(pitch);
+      return [
+        target[0] + dist * cp * Math.sin(yaw),
+        target[1] + dist * sp,
+        target[2] + dist * cp * Math.cos(yaw),
+      ];
+    }
+
+    function resize() {
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      if (canvas.width !== w || canvas.height !== h) {
+        canvas.width = w;
+        canvas.height = h;
+      }
+      gl.viewport(0, 0, canvas.width, canvas.height);
+    }
+
+    function frame() {
+      resize();
+      const eyeNow = walking ? eye : orbitEye();
+      const look = walking
+        ? [
+            eye[0] + Math.cos(walkPitch) * Math.sin(walkYaw),
+            eye[1] + Math.sin(walkPitch),
+            eye[2] + Math.cos(walkPitch) * Math.cos(walkYaw),
+          ]
+        : target;
+      const view = lookAt(eyeNow, look, [0, 1, 0]);
+      const proj = perspective(0.9, canvas.width / Math.max(1, canvas.height), 0.15, 400);
+      const mvp = mul(proj, view);
+      gl.clearColor(0.78, 0.84, 0.86, 1);
+      gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+      gl.enable(gl.DEPTH_TEST);
+      gl.disable(gl.CULL_FACE);
+      const order = draws.filter((d) => d.alpha >= 0.99).concat(draws.filter((d) => d.alpha < 0.99));
+      for (const d of order) {
+        if (showRooms && (d.layer === "roof" || d.layer === "ceiling" || d.layer === "front")) continue;
+        gl.uniformMatrix4fv(loc.mvp, false, new Float32Array(mvp));
+        gl.uniform3fv(loc.color, d.color);
+        gl.uniform1f(loc.alpha, d.alpha);
+        if (d.alpha < 0.99) { gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); }
+        else { gl.disable(gl.BLEND); gl.depthMask(true); }
+        gl.bindBuffer(gl.ARRAY_BUFFER, d.pv);
+        gl.enableVertexAttribArray(loc.pos);
+        gl.vertexAttribPointer(loc.pos, 3, gl.FLOAT, false, 0, 0);
+        gl.bindBuffer(gl.ARRAY_BUFFER, d.nv);
+        gl.enableVertexAttribArray(loc.nrm);
+        gl.vertexAttribPointer(loc.nrm, 3, gl.FLOAT, false, 0, 0);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, d.iv);
+        gl.drawElements(gl.TRIANGLES, d.count, d.type, 0);
+      }
+      gl.depthMask(true);
+      requestAnimationFrame(frame);
+    }
+
+    let drag = null;
+    canvas.addEventListener("pointerdown", (e) => {
+      canvas.setPointerCapture(e.pointerId);
+      drag = { x: e.clientX, y: e.clientY, button: e.button };
+    });
+    canvas.addEventListener("pointerup", () => { drag = null; });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!drag) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      drag.x = e.clientX; drag.y = e.clientY;
+      if (walking) {
+        walkYaw -= dx * 0.005;
+        walkPitch = Math.max(-1.2, Math.min(1.2, walkPitch - dy * 0.005));
+      } else if (drag.button === 2 || e.shiftKey) {
+        const cp = Math.cos(pitch);
+        const rx = Math.cos(yaw), rz = -Math.sin(yaw);
+        const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
+        target[0] += (-dx * rx + dy * fx * cp) * dist * 0.0015;
+        target[2] += (-dx * rz + dy * fz * cp) * dist * 0.0015;
+      } else {
+        yaw -= dx * 0.007;
+        pitch = Math.max(-0.2, Math.min(1.25, pitch + dy * 0.007));
+      }
+    });
+    canvas.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      dist = Math.max(8, Math.min(180, dist * (e.deltaY > 0 ? 1.08 : 0.92)));
+    }, { passive: false });
+    canvas.addEventListener("contextmenu", (e) => e.preventDefault());
+
+    const keys = new Set();
+    window.addEventListener("keydown", (e) => {
+      keys.add(e.key.toLowerCase());
+      if (["w", "a", "s", "d", "q", "e"].includes(e.key.toLowerCase())) e.preventDefault();
+    });
+    window.addEventListener("keyup", (e) => keys.delete(e.key.toLowerCase()));
+    setInterval(() => {
+      if (!walking) return;
+      const step = keys.has("shift") ? 0.85 : 0.38;
+      const fx = Math.sin(walkYaw), fz = Math.cos(walkYaw);
+      if (keys.has("w")) { eye[0] += fx * step; eye[2] += fz * step; }
+      if (keys.has("s")) { eye[0] -= fx * step; eye[2] -= fz * step; }
+      if (keys.has("a")) { eye[0] -= fz * step; eye[2] += fx * step; }
+      if (keys.has("d")) { eye[0] += fz * step; eye[2] -= fx * step; }
+      if (keys.has("e")) eye[1] += step;
+      if (keys.has("q")) eye[1] -= step;
+    }, 16);
+
+    function setMode(mode) {
+      showRooms = mode === "rooms";
+      walking = mode === "walk";
+      canvas.classList.toggle("walk", walking);
+      document.getElementById("exterior").classList.toggle("on", mode === "exterior");
+      document.getElementById("rooms").classList.toggle("on", mode === "rooms");
+      document.getElementById("walk").classList.toggle("on", walking);
+      if (mode === "exterior") {
+        yaw = 0.7; pitch = 0.42; dist = 78; target = target0.slice();
+      }
+      if (mode === "rooms") {
+        yaw = 0.55; pitch = 0.95; dist = 62; target = [28, 4, 16];
+      }
+      if (walking) {
+        eye = [26, 5.2, 22];
+        walkYaw = 2.6;
+        walkPitch = -0.08;
+      }
+    }
+    document.getElementById("exterior").onclick = () => setMode("exterior");
+    document.getElementById("rooms").onclick = () => setMode("rooms");
+    document.getElementById("walk").onclick = () => setMode("walk");
+    document.getElementById("reset").onclick = () => setMode(walking ? "walk" : showRooms ? "rooms" : "exterior");
+    setMode("exterior");
+    if (gl) requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

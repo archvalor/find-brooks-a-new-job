@@ -1,0 +1,13 @@
+# Secrets and local credentials. Never commit these.
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+id_rsa
+id_ed25519
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
