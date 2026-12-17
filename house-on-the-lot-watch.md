@@ -2,7 +2,7 @@
 
 Chat: land hunt, this thread. Say **refresh** to re-hit this board only. Do not refresh vacant land or the older house+RV board unless Brooks asks. Re-fetch primary pages the same day before recommending.
 
-Last live check: **3 Dec 2026, night ET**. Slack `#propertysearch`. **Missouri only**. Craigslist + Marketplace on every future house or land search.
+Last live check: **17 Dec 2026, late afternoon ET**. Slack `#propertysearch`. **Missouri · basement required · ≤30 min of Ozark MO**. Redfin, Zillow, Craigslist, and Marketplace on every future house or land search.
 
 ## Locked filters
 
@@ -14,41 +14,47 @@ Last live check: **3 Dec 2026, night ET**. Slack `#propertysearch`. **Missouri o
 - Wastewater: **septic tank already in**, or the house **already on city sewer**. A holding tank stays, flagged. Perc-only is a gap.
 - Water can wait.
 - **No HOA / POA.**
-- **Inside 30 minutes of a metro of about 100,000 or more** (locked 17 Nov 2026, 11:06 PM). Past that clock, drop it. Casper, Fort Payne, Harrison, Newport, and Winfield do not qualify on their own. Rank **modular + basement** first, then stick/brick with a basement, then stick/brick with no basement. A stick/brick house with no basement can stay. A modular without a basement does not get this boost and is not a modular-board keep.
+- **Missouri Ozark clock (17 Dec 2026, late afternoon):** this Missouri board is **inside about 30 minutes of Ozark, MO** (city of Ozark / Christian County — not Ozark County / Gainesville). Past that, drop it. The nationwide “30 min of a 100k+ metro” clock still applies elsewhere; for this Missouri pull the Ozark radius is the geographic filter. St. Joseph and Joplin are out on this board.
+- **Missouri basement lock (17 Dec 2026):** for **Missouri only**, a **basement is required** (finished, unfinished, partial, or walk-out). Crawl, slab, and no-basement stick/brick are **out**. Rank **modular + basement** first, then stick/brick with a basement.
 - Snow optional. Cash ceiling **~$300k**.
-- **This pull:** Missouri only. Other-state keeps from 29 Nov nationwide stay parked, not dropped as sold.
+- **This pull:** Missouri Ozark 30-min + basement. St. Joseph basement keeps from earlier today stay **parked** (wrong clock for this board), not dropped as sold. Tennessee board stays parked.
 - Foreclosure / REO / auction still gets a scan when this board is refreshed. Same lot locks.
 - **Listing URLs (locked 29 Nov 2026):** re-open the primary page the same day before posting. The page must show **that one address**. Drop 404/406, login walls, city/zip indexes, and any URL that lands on the site home. Swap to another broker page that still shows the listing.
-- **FSBO sources (locked 3 Dec 2026):** every house or land search also scans **Craigslist** and **Facebook Marketplace** in the hunt area. Same lot locks. A post with no street address stays off.
+- **Portal + FSBO sources (locked 3 Dec 2026; Redfin/Zillow 16 Dec 2026):** every house or land search also scans **Redfin**, **Zillow**, **Craigslist**, and **Facebook Marketplace** in the hunt area. Same lot locks. A post with no street address stays off. Prefer a primary broker/MLS URL when posting; Redfin or Zillow is fine when that page shows the one address.
 
 ## On the board
 
-Ranked: modular + basement, then stick/brick + basement, then stick/brick with no basement.
+Ranked: modular + basement, then stick/brick + basement.
 
 No Missouri page this pull said **state-code modular on a basement**.
 
 | Address | MLS | Status this check | Why it stays | Primary URL |
 | --- | --- | --- | --- | --- |
-| 3901 S 22nd St, St. Joseph MO | Heartland 2652585 | Active **$159,000** | 1935 frame · 962 sq ft · laundry **in basement** · 1.25 ac · septic pumped · public water · no HOA. St. Joseph clock. | https://www.remax-midstates.com/realestate/details/24987130/3901-s-22nd-street-st-joseph-mo-64503 |
-| 10801 SW Bluff Rd, St. Joseph MO | Heartland 2643782 | Active **$184,900** · Showcase updated 3 Dec 2026, 4:36 PM | Price drop from $189,900. 1912 farmhouse · 817 sq ft · **unfinished basement** · 2.45 ac · septic · heat pump · no HOA. Open house 5–6 Dec. | https://showcase.realestatedigital.com/property-details/10801-sw-bluff-rd-saint-joseph-mo-64504-290000542375?l=439802598 |
-| 357 Fordland Hills Dr, Fordland MO | SOMO 60337470 | Active **$269,900** | 2003 house · 2,822 sq ft · **finished walk-out basement** · 4.3 ac · septic · well · electric heat · no HOA. Springfield about 25–30 min. | https://www.reecenichols.com/realestate/details/78421593/357-fordland-hills-drive-fordland-mo-65652 |
-| 19973 Elm Rd, Joplin MO | OGAR 265963 | Active **$139,900** | 1940 house · 1,193 sq ft · **no basement** · 1.06 ac · septic pumped · city water · no HOA. Joplin metro. Stick, no basement. Confirm the meter. | https://trickeycotten.remax-midstates.com/realestate/details/78393073/19973-elm-road-joplin-mo-64801 |
+| 357 Fordland Hills Dr, Fordland MO | SOMO 60337470 | Active **$259,000** | Stick · **finished walk-out basement** · 4.3 ac · septic · well · no HOA · Electricity/propane on house. ~25–30 min Ozark (prior Ozark-hour board used ~28 min from 111 W Jay). | https://www.reecenichols.com/realestate/details/78421593/357-fordland-hills-drive-fordland-mo-65652 |
 
 ## Dropped this pull
 
 | Address | Why | Primary URL |
 | --- | --- | --- |
-| 6501 S 16th St, St. Joseph MO | 4.85 ac, unfinished basement, septic, $245,000. **Off market** 3 Dec 2026. | https://www.kansascityagent.com/homes/6501-S-16th-Street/St-Joseph/MO/64504/179864093/ |
-| 2920 Pear St, St. Joseph MO | Full basement, 2.00 ac, septic, no HOA, $249,990. **Pending** 30 Oct 2026. | https://www.reecenichols.com/realestate/details/40541839/2920-pear-street-st-joseph-mo-64503 |
-| 26247 State Hwy U, Mansfield MO | Unfinished basement, 5 ac, septic, Active $230,000. Springfield about 50–60 min. | https://www.coldwellbanker.com/mo/mansfield/26247-highway-u/lid-P00800000HK2ykMOm57iI6RdMhqSvukhzGzebpgu |
-| 4372 E 13th St, Joplin MO | 2.55 ac, septic, Joplin clock, $75,000. Crawl. MLS **Electricity Available** (meter-in not stated). | https://www.reecenichols.com/realestate/details/78392537/4372-e-13th-street-joplin-mo-64801 |
-| 3614 Ajax Rd, St. Joseph MO | Unfinished basement, septic, $125,000. **0.96 ac** fails the acre lock. | https://www.kansascityagent.com/homes/3614-Ajax-Road/St-Joseph/MO/64503/183673949/ |
-| 2753 W Nichols St, Springfield MO | Partial basement, city sewer, $259,900. **0.99 ac** fails the acre lock. | https://joyce.remax-midstates.com/realestate/details/78540087/2753-w-nichols-street-springfield-mo-65803 |
-| 639 Summit Rd, Ozark MO | 10 ac, septic, no basement. **$379,900** over the cash ceiling. | https://springfieldmohomesforsale.com/homes/639-summit-road-ozark-mo-65721-60338319/ |
-| 2600 Tennessee Rd, Ozark MO | 6.3 ac, walk-out, septic. **$415,000** over the cash ceiling. | https://springfieldmohomesforsale.com/homes/2600-tennessee-road-ozark-mo-65721-60337148/ |
+| 3901 S 22nd St, St. Joseph MO | Basement keep, Active $159k — **past Ozark 30-min clock**. Parked, not sold. | https://www.remax-midstates.com/realestate/details/24987130/3901-s-22nd-street-st-joseph-mo-64503 |
+| 10801 SW Bluff Rd, St. Joseph MO | Basement keep, Active $184.9k — **past Ozark 30-min clock**. Parked, not sold. | https://showcase.realestatedigital.com/property-details/10801-sw-bluff-rd-saint-joseph-mo-64504-290000542375?l=439802598 |
+| 26247 State Hwy U, Mansfield MO | Unfinished basement · 5 ac · Active $230k — Mansfield ~50–60 min Ozark. | https://foxandriley.com/mo-real-estate/mansfield/26247-state-highway-u-mls-60328754 |
+| 2418 S Farm Rd 237, Rogersville MO | Basement · 4.32 ac · septic — Active **$489,900** over cash ceiling (LandWatch $230k is stale prior list). | https://www.murney.com/realestate/details/53589107/2418-s-farm-road-237-rogersville-mo-65742 |
+| 2600 Tennessee Rd, Ozark MO | Finished walk-out · 6.3 ac · Active **$415,000** over cash ceiling. | https://www.murney.com/realestate/details/15006073/2600-tennessee-road-ozark-mo-65721 |
+| 650 Hidden Pond Dr, Fordland MO | 3 ac · septic · Ozark-side — **slab / no basement**. | https://springfieldmohomesforsale.com/homes/650-hidden-pond-drive-fordland-mo-65652-60325060/ |
+| 1906 Michael Ln, Nixa MO | ~1 ac · septic · crawl — **no basement**; 1.00 acre fails. | https://ozarkshomerealty.com/real-estate-mls/1906-Michael-Lane-Nixa-MO/lid-60334890/ |
+| 1885 N 14th St, Ozark MO | 1.07 ac · septic — **mobile / HUD**. | https://springfieldmohomesforsale.com/homes/1885-n-14th-street-ozark-mo-65721-60339755/ |
+| 1201 E East Court, Ozark MO | Walk-out basement · **0.37 ac** fails acre lock. | https://www.murney.com/realestate/details/15002492/1201-e-east-court-ozark-mo-65721 |
+| Weebly FSBO “Ozark 6.3 acres” $199k | Finished walk-out claimed — **no street address** on page (stays off). Likely stale vs 2600 Tennessee MLS. | https://ozarkhome.weebly.com/ |
+| 49 E Tower Rd, Gainesville MO | Basement · 3.6 ac · septic — **Ozark County / Gainesville**, not ≤30 min of Ozark city. | https://morealestate.net/real-estate-ml/49-E-Tower-Road-Gainesville-MO/lid-588330 |
+
+## Parked (wrong clock or other state)
+
+| Address | Note | Primary URL |
+| --- | --- | --- |
+| 3901 S 22nd / 10801 SW Bluff, St. Joseph MO | Still Active basement keeps; out only for Ozark radius. | See Dropped links above |
+| Tennessee 16 Dec board (5 keeps) | Not re-verified this pull. | See prior Tennessee canvas |
 
 ## This pass
 
-3 Dec Missouri-only re-pull. **6501 S 16th is off market.** Bluff Rd cut **$5,000** to **$184,900**. Fordland and 22nd still Active. New stick keep without a basement: Elm Rd, Joplin. No Active Missouri modular-on-basement page. King Hill St. Joseph stays off until a page states septic or city sewer.
-
-3 Dec night: Marketplace location is **Ozark, MO** (was Ringgold GA). Radius still 500 mi; Missouri-only filter applied. **No FSBO keep.** Dropped with live listing URLs: [20493 Farm Road 1110, Cassville](https://www.facebook.com/marketplace/item/1863377418420677/) $275,000, 17.3 ac, septic + 50-amp — shop/barndo, ~50 min Springfield; [3.5 ac Foristell](https://www.facebook.com/marketplace/item/2059635391324870/) $69,000 — electric at the road, septic permit only; [14 Cherry Bark Trail, Pineville](https://www.craigslist.org/view/d/pineville-acres-for-sale/eshr9UXRRV9RQeDETqRH7V) $80,000, 5.17 ac — electric on lot, septic not on page; [Ash Grove farmhouse](https://www.craigslist.org/view/d/ash-grove-ash-grove-3br-2ba-sq-ft/iZwLF3j9ywhWpXPH16HGCj) $179,900 — town lot; [355 State Rd MM, Buffalo](https://www.craigslist.org/view/d/buffalo-all-want-for-christmas-is-house/5uVLD2ikWK3poW9J3Ekgjj) $174,900 — past Springfield clock; [11531 CR 199, Webb City](https://www.craigslist.org/view/d/alba-story-farm-house-on-acres/dF9UjfyYPkJb99Mw7VhEnf) septic not stated.
+**17 Dec 2026 late afternoon:** Missouri re-pull with **basement required** and **≤30 minutes of Ozark, MO**. One Active keep: Fordland Hills. St. Joseph basement keeps parked off this clock. No modular-on-basement. No address-bearing FSBO keep under locks. Inventory under $300k with basement + >1 acre inside the Ozark radius is very thin.
