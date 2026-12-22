@@ -2,7 +2,7 @@
 
 Chat: land hunt (this thread). Refresh on demand: say **refresh**. Do not quote a prior session’s status without re-fetching primary MLS the same day.
 
-Last live check: **3 Dec 2026, night ET** (Missouri FSBO only; 23 Nov MLS land board not re-hit). Hunt ceiling **~$300k**. Vacant preferred **~$100k**. RV pedestal not required. Slack `#propertysearch`. Craigslist + Marketplace on every future home or land search.
+Last live check: **16 Dec 2026, afternoon ET** (Missouri vacant land slice with house rerun; nationwide land board not fully re-hit). Hunt ceiling **~$300k**. Vacant preferred **~$100k**. RV pedestal not required. Slack `#propertysearch`. Redfin, Zillow, Craigslist, and Marketplace on every future home or land search.
 
 ## Locked filters
 
@@ -19,7 +19,9 @@ Last live check: **3 Dec 2026, night ET** (Missouri FSBO only; 23 Nov MLS land b
 - **Vacant with no house is a full option** (locked 7 Nov 2026), not a near-miss of the house hunt.
 - **Map (locked 10 Nov 2026):** all US states except **Alaska** and **Texas**, **equal query weight**. No TN/AR/MO/KY (or NC/GA) priority belt. 0% wage tax is a plus, not a must. Florida and the Northeast are in if the other locks fit.
 
-Primary sources beat syndication. **Craigslist** and **Facebook Marketplace** are in on **every** home or land search (locked 3 Dec 2026). Same lot locks. A post with no street address stays off.
+Primary sources beat syndication. **Redfin**, **Zillow**, **Craigslist**, and **Facebook Marketplace** are in on **every** home or land search (CL/FB locked 3 Dec 2026; Redfin/Zillow locked 16 Dec 2026). Same lot locks. A post with no street address stays off. Prefer a primary broker/MLS URL when posting; Redfin or Zillow is fine when that page shows the one address.
+
+16 Dec 2026 Missouri vacant land slice (with house rerun): **no keep.** Closest misses: [5701 Pleasant Ave, St. Joseph](https://teamlakedream.remax-midstates.com/realestate/details/143888879/5701-pleasant-avenue-st-joseph-mo-64503) 1.75 ac $85k — electric pole on lot, septic **approved** not installed; [0001 Oak Rd, Asbury](https://mnielsen2.remax-midstates.com/realestate/details/142737404/0001-oak-road-asbury-mo-64832) 7.8 ac $78k — electric **at the road**; Old 66 Blvd Joplin 1.19 ac — septic needed.
 
 3 Dec 2026 night FSBO land scan (Missouri, Marketplace **Ozark MO**): **no keep.** [14 Cherry Bark Trail, Pineville](https://www.craigslist.org/view/d/pineville-acres-for-sale/eshr9UXRRV9RQeDETqRH7V) 5.17 ac $80,000 — electric on the lot, septic not on the page, Woodhaven subdivision. [3.5 ac Foristell](https://www.facebook.com/marketplace/item/2059635391324870/) $69,000 — electric at the road, septic permit only. [2061 Jericho Ln, Joplin](https://www.craigslist.org/view/d/joplin-2061-jericho-lane-joplin-mo-64804/pTUBquhrDLdJvTQjFgrdt3) 5 ac $87,500 — utilities not on the page. [Holt 340, Forbes](https://www.craigslist.org/view/d/amazonia-284-acres-holt-county-mo/dvZLmCSBquiwoHXgsLfdwQ) 2.84 ac $62,500 — electric on site, septic extra. Business US-71 Andrew County 7 ac $225,000 — electric **at the highway frontage**.
 

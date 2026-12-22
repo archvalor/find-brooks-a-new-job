@@ -2,7 +2,7 @@
 
 Round numbers. No account numbers, logins, or statements stored here.
 
-Last updated: 2026-12-03 (Craigslist + Marketplace locked on all future home/land searches; Ozark Marketplace rerun; no FSBO keep)
+Last updated: 2026-12-16 (Missouri house rerun with Redfin/Zillow; Elm off market; three new no-basement keeps)
 
 ## Replacement target
 

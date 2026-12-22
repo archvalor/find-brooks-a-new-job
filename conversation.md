@@ -148,6 +148,7 @@ Locked: Active or Contingent; ≥1 acre; casita/building preferred; city/utility
 
 ## Session log
 
+- 22 Dec 2026: Brooks asked to sync the find brooks a new job chats with agents to GitHub each time. Agent chats and canvases copy into this repo and push after each chat. Public repo: https://github.com/archvalor/find-brooks-a-new-job.
 - 5 Dec 2026: Brooks asked to copy this folder to GitHub, not GitLab. Signed in as **archvalor**. Public repo: https://github.com/archvalor/find-brooks-a-new-job. The Desktop folder stays the working copy.
 - 5 Dec 2026, evening: Brooks asked to make that GitHub repo public and to upload the Desktop copy.
 - 20 Aug 2026: Named this agent; saved folder on Desktop (no git). Agreed full-time path, redacted money, life goals as filters.
