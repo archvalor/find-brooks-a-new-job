@@ -2,7 +2,7 @@
 
 Chat: land hunt, this thread. Say **refresh** to re-hit this board only. Do not refresh vacant land or the older house+RV board unless Brooks asks. Re-fetch primary pages the same day before recommending.
 
-Last live check: **21 Dec 2026, evening ET**. Slack `#propertysearch`. **Missouri · basement required · ≤30 min of Ozark MO**. Redfin, Zillow, Craigslist, and Marketplace on every future house or land search.
+Last live check: **21 Dec 2026, late evening ET**. **Missouri · basement required · ≤30 min of Ozark MO**. Redfin, Zillow, Craigslist, and Marketplace on every future house or land search. This refresh was not posted to Slack.
 
 ## Locked filters
 
@@ -30,16 +30,19 @@ No Missouri page this pull said **state-code modular on a basement**.
 
 | Address | MLS | Status this check | Why it stays | Primary URL |
 | --- | --- | --- | --- | --- |
-| 357 Fordland Hills Dr, Fordland MO | SOMO 60337470 | Active **$259,000** | Stick · **finished walk-out basement** · 4.3 ac · septic · well · no HOA · Electricity/propane on house. ~25–30 min Ozark (prior Ozark-hour board used ~28 min from 111 W Jay). Price cut 5 Dec from $269,900. | https://springfieldmohomesforsale.com/homes/357-fordland-hills-drive-fordland-mo-65652-60337470/ |
+| 292 Canopy Dr, Spokane MO | SOMO 60335165 | Active **$299,900** | Stick · **finished walk-out basement** · 4.59 ac · septic · well · no HOA · Electric cooktop on house. Price cut 10 Dec from $349,900. Valhalla ~28 min from 111 W Jay / Ozark square to Canopy Drive. Stale pages still showed $349,900 / under contract. | https://springfieldmohomesforsale.com/homes/292-canopy-drive-spokane-mo-65754-60335165/ |
 
 ## Dropped this pull
 
 | Address | Why | Primary URL |
 | --- | --- | --- |
+| 357 Fordland Hills Dr, Fordland MO | Active $259,000 · walk-out · 4.3 ac · septic · well · no HOA — **past Ozark ≤30-min clock** (Valhalla ~32–34 min from Ozark square / 111 W Jay via US 65 and US 60). Prior board used ~28 min. | https://springfieldmohomesforsale.com/homes/357-fordland-hills-drive-fordland-mo-65652-60337470/ |
 | 2600 Tennessee Rd, Ozark MO | Finished walk-out · 6.3 ac · **Pending** $415,000 (also over cash ceiling). | https://springfieldmohomesforsale.com/homes/2600-tennessee-road-ozark-mo-65721-60337148/ |
 | 700 Hiawatha Rd, Fordland MO | Walk-out · 5 ac · **Pending** $339,900. MLS Type Mobile/Modular; page does not confirm state-code modular. Over cash ceiling. | https://springfieldmohomesforsale.com/homes/700-hiawatha-road-fordland-mo-65652-60332777/ |
 | 2418 S Farm Rd 237, Rogersville MO | Basement · 4.32 ac — Realtor.com **Off Market**, listing removed 3 Dec 2026. Stale IDX $489,900 is over the cash ceiling anyway. | https://www.realtor.com/realestateandhomes-detail/2418-S-Farm-Rd-237_Rogersville_MO_65742_M89942-91137 |
 | 1944 Smyrna Rd, Ozark MO | Basement · 5 ac · septic — **Sold** 1 Sep 2026 (stale IDX still showed Active $298,500). | https://foxandriley.com/mo-real-estate/ozark/1944-smyrna-road-mls-60329489 |
+| 58 Pleasant Grove Rd, Fordland MO | Basement · 4.38 ac · septic — **Sold** 27 Aug 2026. Stale pages still showed Active $279,000. | https://foxandriley.com/mo-real-estate/fordland/58-pleasant-grove-road-mls-60323778 |
+| 306 S Center St, Fordland MO | Full unfinished basement · Active $185,900 · city sewer — **0.37 ac**. | https://springfieldmohomesforsale.com/homes/306-s-center-street-fordland-mo-65652-60339625/ |
 | 311 E Jackson St, Ozark MO | Full walk-out basement · public sewer · Active $219,900 — **1.00 acre fails**. Flood Zone AE. | https://springfieldmohomesforsale.com/homes/311-e-jackson-street-ozark-mo-65721-60333753/ |
 | 3303 N 31st St, Ozark MO | Finished walk-out · Active $355,000 — **0.24 ac** and over cash ceiling. | https://foxandriley.com/mo-real-estate/ozark/3303-n-31st-street-mls-60340126 |
 | 1201 E East Court, Ozark MO | Walk-out basement · **Pending** $219,900 · **0.37 ac**. | https://www.zillow.com/homedetails/1201-E-East-Ct-Ozark-MO-65721/112461057_zpid/ |
@@ -67,6 +70,15 @@ No Missouri page this pull said **state-code modular on a basement**.
 | 49 E Tower Dr, Gainesville MO | Basement · 3.6 ac — **Sold** 15 Oct 2026 · Ozark County / Gainesville, not ≤30 min of Ozark city. | https://www.main-streethomes.com/property-search/detail/205/60315548/49-e-tower-dr-gainesville-mo-65655/ |
 | 3901 S 22nd St, St. Joseph MO | Basement keep, Active $159,000 — **past Ozark 30-min clock**. Parked, not sold. | https://www.coldwellbanker.com/mo/st-joseph/3901-s-22nd-st/lid-P00800000HKo1XyJiHzbDrMFsZDYnbrGZRXXkpM6 |
 | 10801 SW Bluff Rd, St. Joseph MO | Basement keep, For Sale $184,900 — **past Ozark 30-min clock**. Parked, not sold. | https://showcase.realestatedigital.com/property-details/10801-sw-bluff-rd-saint-joseph-mo-64504-290000542375?l=439802598 |
+| 173 Evergreen Cir, Billings MO | 1.67 ac · Active $196,000 — **manufactured / HUD**. | https://foxandriley.com/mo-real-estate/billings/173-evergreen-circle-mls-60339826 |
+| 9083 State Hwy A, Billings MO | 3.53 ac · Active $225,000 · earth berm — **no basement**. Listing city Billings; county Stone / Hurley schools. | https://springfieldmohomesforsale.com/homes/9083-state-highway-a-billings-mo-65610-60325065/ |
+| 274 State Hwy KK, Rogersville MO | Active $249,900 — **0.96 acre fails** · no basement. | https://springfieldmohomesforsale.com/homes/274-state-highway-kk-rogersville-mo-65742-60333001/ |
+| 2504 S 7th St, Ozark MO | Active $292,000 — **crawl** · **0.23 ac**. | https://www.weichert.com/139937400/ |
+| 1309 S 9th St, Ozark MO | Partial basement · short sale $100,000 — **0.34 ac**. | https://springfieldmohomesforsale.com/homes/1309-s-9th-street-ozark-mo-65721-60329568/ |
+| 442 E Main St, Fordland MO | Active $184,900 — **0.5 ac** · no basement. | https://springfieldmohomesforsale.com/homes/442-e-main-street-fordland-mo-65652-60339520/ |
+| 218 Reno Hollow Rd, Spokane MO | Walk-out · 2.3 ac · septic — Active **$334,900**, over cash ceiling. | https://springfieldmohomesforsale.com/homes/218-reno-hollow-road-spokane-mo-65754-60330247/ |
+| 1191 Bobcat Rd, Rogersville MO | 3 ac · **Pending** $250,000 — **no basement**. | https://springfieldmohomesforsale.com/homes/1191-bobcat-road-unit-3-acres-rogersville-mo-65742-60338563/ |
+| 13789 W Farm Rd 194, Billings MO | 5.21 ac · **Pending** $285,000 — **no basement**. Republic schools / Greene County. | https://springfieldmohomesforsale.com/homes/13789-w-farm-road-194-billings-mo-65610-60336947/ |
 
 Weebly FSBO “Ozark 6.3 acres” $199,000 still has **no street address**, so it stays off the posted board: https://ozarkhome.weebly.com/
 
@@ -79,4 +91,4 @@ Weebly FSBO “Ozark 6.3 acres” $199,000 still has **no street address**, so i
 
 ## This pass
 
-**21 Dec 2026 evening ET:** Missouri re-pull with **basement required** and **≤30 minutes of Ozark, MO**. Pages opened the same day. One Active keep: Fordland Hills, still $259,000. Tennessee Rd and Hiawatha moved to Pending. Farm Rd 237 listing removed 3 Dec. Smyrna sold 1 Sep (stale Active pages ignored). New under-$300k acreage in Rogersville, Clever, Fordland, and Sparta failed basement, HOA, mobile, or acre locks. 311 E Jackson has a basement but 1.00 acre fails. No modular-on-basement Active keep. No address-bearing Craigslist keep. Facebook Marketplace fetches timed out. Redfin Ozark city-id fetch landed on Monroeville, AL, so that index was not used. Inventory under $300k with basement + >1 acre inside the Ozark radius is still very thin.
+**21 Dec 2026 late evening ET:** Second Missouri re-pull the same night with **basement required** and **≤30 minutes of Ozark, MO**. Pages opened again. One Active keep: **292 Canopy Dr, Spokane** cut 10 Dec to **$299,900** (walk-out, 4.59 ac, Valhalla ~28 min). [357 Fordland Hills](https://springfieldmohomesforsale.com/homes/357-fordland-hills-drive-fordland-mo-65652-60337470/) still Active $259,000 but Valhalla is ~32–34 min from Ozark, so it drops on the clock (prior board used ~28 min). Tennessee Rd and Hiawatha still Pending. Farm Rd 237 still Off Market. Pleasant Grove sold 27 Aug (stale Active pages ignored). 306 S Center has a basement but 0.37 ac. 218 Reno Hollow has a basement but $334,900. No modular-on-basement. No address-bearing Craigslist keep. Facebook Marketplace HTML opened with no extractable hunt-area street listings. Redfin Ozark city 14435 and Fordland ZIP 65652 opened; guessed Fordland city id landed on Dublin, TX. Stale Fordland Hills $269,900 snippets ignored. Not posted to Slack.
