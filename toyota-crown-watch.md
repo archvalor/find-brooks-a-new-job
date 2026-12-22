@@ -1,6 +1,8 @@
 # Toyota Crown
 
-Daily hunt. Ship to **110 Maple Creek, Wallace, NC 28466**. Slack: **SaylorFamily** `#carsearch`.
+**Cancelled 16 Dec 2026.** The daily search should not run and should not post to Slack unless Brooks asks again.
+
+Ship to **110 Maple Creek, Wallace, NC 28466**. Slack: **SaylorFamily** `#carsearch`.
 
 The Camry hunt is closed. A Camry does not qualify.
 

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hooks": {
+    "stop": [
+      {
+        "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .cursor/hooks/sync-chats-to-github.ps1",
+        "timeout": 60
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .cursor/hooks/sync-chats-to-github.ps1 -Commit",
+        "timeout": 120
+      }
+    ]
+  }
+}

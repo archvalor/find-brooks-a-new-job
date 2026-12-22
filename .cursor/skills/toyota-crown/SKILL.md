@@ -9,7 +9,9 @@ description: >-
 
 # Toyota Crown hunt
 
-Search the live web the same day. Never recommend from memory. Update `toyota-crown-watch.md` and `conversation.md` after each scan.
+The daily search is cancelled. Brooks stopped **Toyota Crown daily search** on 16 Dec 2026. Do not turn it back on, and do not post to `#carsearch`, unless he asks for a search.
+
+Search the live web the same day only when he asks. Never recommend from memory. Update `toyota-crown-watch.md` and `conversation.md` after each scan.
 
 The Camry hunt is closed. A Camry does not qualify.
 
